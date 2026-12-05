@@ -86,7 +86,7 @@ Details: [architecture](docs/architecture.md) · [security & privacy](docs/secur
 
 ## Results
 
-> From a live deployment; reports in [`docs/evidence`](docs/evidence).
+> Status: Built and tested in Continuous integration (CI); live deployment and measurements in progress.
 
 | Check | Target | Result |
 |---|---|---|
