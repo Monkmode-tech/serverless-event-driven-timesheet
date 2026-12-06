@@ -6,6 +6,27 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+**AWS services used**
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/api-gateway.svg" width="40" height="40" alt="API Gateway"><br><sub>API Gateway</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/cognito.svg" width="40" height="40" alt="Cognito"><br><sub>Cognito</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/lambda.svg" width="40" height="40" alt="Lambda"><br><sub>Lambda</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/eventbridge.svg" width="40" height="40" alt="EventBridge"><br><sub>EventBridge</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/step-functions.svg" width="40" height="40" alt="Step Functions"><br><sub>Step Functions</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/sqs.svg" width="40" height="40" alt="SQS"><br><sub>SQS</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/sns.svg" width="40" height="40" alt="SNS"><br><sub>SNS</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/dynamodb.svg" width="40" height="40" alt="DynamoDB"><br><sub>DynamoDB</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/s3.svg" width="40" height="40" alt="S3"><br><sub>S3</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/kms.svg" width="40" height="40" alt="KMS"><br><sub>KMS</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/cloudwatch.svg" width="40" height="40" alt="CloudWatch"><br><sub>CloudWatch</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/iam.svg" width="40" height="40" alt="IAM"><br><sub>IAM</sub></td>
+  </tr>
+</table>
+
 **Roles this project supports:** Cloud Engineer · Cloud Solutions Architect · Cloud DevOps Engineer · Cloud Security Engineer
 
 ## In plain terms (2-minute read)
