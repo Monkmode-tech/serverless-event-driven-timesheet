@@ -94,14 +94,7 @@ prove the money math.
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    u([Employees · Managers · HR]) --> api["HTTP API<br/>Cognito JWT"] --> fn["api Lambda"] --> ddb[("DynamoDB")]
-    ddb -->|stream| pipe["EventBridge Pipe"] --> bus{{"Event bus<br/>+ archive"}}
-    bus --> q1["SQS → notify"] & q2["SQS → ledger"] & audit["audit log"]
-    sched["Scheduler / HR"] --> sfn["Step Functions<br/>payroll"] --> s3[("S3 encrypted<br/>exports")]
-    sfn --> ddb
-```
+![Serverless, event-driven timesheet and payroll architecture on AWS](docs/images/architecture.drawio.svg)
 
 Details: [architecture](docs/architecture.md) · [security & privacy](docs/security.md) · [runbook](docs/runbook.md) · [cost](docs/cost.md) · [ADRs](docs/adr)
 
