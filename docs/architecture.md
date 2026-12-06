@@ -1,5 +1,11 @@
 # Architecture
 
+![Serverless, event-driven timesheet and payroll architecture on AWS](images/architecture.drawio.svg)
+
+The diagram is an editable draw.io file: open `docs/images/architecture.drawio.svg` in diagrams.net or the VS Code Draw.io extension.
+
+## Detailed event flow
+
 ```mermaid
 flowchart LR
     users([Employees · Managers · HR]) -->|sign in| cognito["Cognito user pool<br/>groups: employees, managers, hr"]
